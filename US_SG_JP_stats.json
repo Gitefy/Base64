@@ -1,6 +1,6 @@
 {
   "source_v2ray": "https://234.qzz.io/fsllist64",
-  "source_clash": "https://234.qzz.io/fsllistyaml",
+  "source_clash": "https://isdo.dpdns.org/fsllistyaml",
   "source_jikun": "https://jikun.zmxoo.xyz/subapi?token=free_13V4wWlMnOxPCGn&placeholder=1&placeholder=2&placeholder=3",
   "source_jikun_extra": "https://jikun.zmxoo.xyz/subapi?token=free_OG0XWCb1RGwDWl0&placeholder=1&placeholder=2&placeholder=3",
   "source_jikun_third": "https://jikun.zmxoo.xyz/subapi?token=free_3yGzINPbgT2HQEp&placeholder=1&placeholder=2&placeholder=3",
@@ -11,8 +11,8 @@
   "retired_sources_count": 6,
   "retired_this_run": [],
   "manual_seed_nodes": 3,
-  "previous_github_nodes": 14,
-  "source_nodes": 23,
+  "previous_github_nodes": 15,
+  "source_nodes": 21,
   "jikun_source_nodes": 0,
   "jikun_clash_proxies": 0,
   "jikun_extra_source_nodes": 0,
@@ -25,12 +25,12 @@
   "mitce_clash_proxies": 0,
   "abyss_source_nodes": 0,
   "abyss_clash_proxies": 0,
-  "filtered_unique": 33,
-  "testable": 20,
-  "usable": 8,
-  "strict_selected": 8,
-  "grace_retained": 7,
-  "selected": 15,
+  "filtered_unique": 26,
+  "testable": 13,
+  "usable": 5,
+  "strict_selected": 5,
+  "grace_retained": 6,
+  "selected": 11,
   "test_location": "china-vps-self-hosted",
   "probe_binary": "/opt/china-probe/mihomo",
   "probe_routing_mark": 524288,
@@ -44,36 +44,36 @@
   "required_success_rounds": 2,
   "grace_fail_runs": 1,
   "max_delay_ms": 3000,
-  "endpoint_duplicates_removed": 0,
+  "endpoint_duplicates_removed": 1,
   "usable_by_country": {
-    "US": 8,
-    "SG": 0,
+    "US": 4,
+    "SG": 1,
     "JP": 0
   },
   "strict_selected_by_country": {
-    "US": 8,
-    "SG": 0,
+    "US": 4,
+    "SG": 1,
     "JP": 0
   },
   "grace_retained_by_country": {
-    "US": 7,
+    "US": 6,
     "SG": 0,
     "JP": 0
   },
   "selected_by_country": {
-    "US": 15,
-    "SG": 0,
+    "US": 10,
+    "SG": 1,
     "JP": 0
   },
   "quota_if_capped": {
-    "US": 8,
-    "SG": 0,
+    "US": 4,
+    "SG": 1,
     "JP": 0
   },
   "selected_latency_ms": {
-    "min": 1482,
-    "max": 2172,
-    "median": 1913
+    "min": 1085,
+    "max": 1784,
+    "median": 1309
   },
-  "generated_at_utc": "2026-11-28T07:52:21Z"
+  "generated_at_utc": "2026-11-28T20:06:46Z"
 }
