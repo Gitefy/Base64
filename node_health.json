@@ -3,9 +3,9 @@
   "nodes": {
     "hysteria2://qtMKhrFAMrVZUfupkc5CFHmRKYtNPSjt@165.154.193.165:443?insecure=1&obfs=salamander&obfs-password=d7897b996af77eeecb7ac010361d74fb&sni=165.154.193.165": {
       "ever_passed": true,
-      "fail_streak": 40,
+      "fail_streak": 41,
       "last_pass_utc": "2026-11-10T07:21:35Z",
-      "last_fail_utc": "2026-11-30T08:26:55Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "vless://E87458F5-4186-41CA-A12C-8AF69A337A67@sg2-r.link-t7.com:10037?encryption=none&flow=&fp=chrome&mode=gun&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&security=reality&serviceName=update&sid=686c0ef0&sni=s0.awsstatic.com&type=grpc": {
       "ever_passed": true,
@@ -43,9 +43,9 @@
     },
     "https://fan.596189.xyz:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 6,
+      "fail_streak": 7,
       "last_pass_utc": "2026-10-17T20:38:37Z",
-      "last_fail_utc": "2026-11-24T09:57:21Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "https://null:null@jewelscollecti.icu:443?allowInsecure=1&sni=jewelscollecti.icu": {
       "ever_passed": false,
@@ -554,9 +554,8 @@
     },
     "https://null:null@fan.365747.xyz:443": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-16T06:33:09Z",
-      "last_fail_utc": "2026-11-17T07:57:08Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-01T02:08:52Z"
     },
     "https://138.199.35.204:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -583,8 +582,9 @@
     },
     "https://fan.571589.xyz:443": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-11-30T08:26:55Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-11-30T08:26:55Z",
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "https://138.199.35.210:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -1231,9 +1231,9 @@
     },
     "https://138.199.35.198:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-11-29T20:34:51Z",
-      "last_fail_utc": "2026-11-30T08:26:55Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "vless://b1c31d36-c6b5-414b-88d2-9e24e7bfcca3@104.24.43.44:443?fp=chrome&host=www.nihaoyun.top&path=%2F&security=tls&sni=www.nihaoyun.top&type=ws": {
       "ever_passed": false,
@@ -1913,9 +1913,8 @@
     },
     "https://138.199.35.220:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
-      "last_pass_utc": "2026-11-29T20:34:51Z",
-      "last_fail_utc": "2026-11-30T08:26:55Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-01T02:08:52Z"
     },
     "https://162.217.114.50:443?allowInsecure=1": {
       "ever_passed": true,
@@ -2208,9 +2207,9 @@
     },
     "https://38.28.185.152:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_pass_utc": "2026-10-21T21:44:58Z",
-      "last_fail_utc": "2026-11-26T21:35:06Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "https://null:None@138.199.35.195:9002?allowInsecure=1&sni=138.199.35.195": {
       "ever_passed": false,
@@ -2264,9 +2263,9 @@
     },
     "https://138.199.35.200:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-11-29T20:34:51Z",
-      "last_fail_utc": "2026-11-30T08:26:55Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "vless://57beeeb0-03fc-4fc9-94da-7604488a7134@funagfrdfs.alixxplay.com:35544?flow=xtls-rprx-vision&fp=ios&pbk=HrcXRHtsitc_AVlN-_8fZuRgaP-Mqa_9JJotI9OnkVc&security=reality&sid=25c79e5856c7&sni=iosapps.itunes.apple.com&type=tcp": {
       "ever_passed": false,
@@ -2367,9 +2366,9 @@
     },
     "https://137.175.22.45:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-11-29T20:34:51Z",
-      "last_fail_utc": "2026-11-30T08:26:55Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "https://148.135.10.80:443?allowInsecure=1": {
       "ever_passed": true,
@@ -2680,9 +2679,8 @@
     },
     "https://null:None@138.199.35.201:9002?allowInsecure=1&sni=138.199.35.201": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-23T07:42:38Z",
-      "last_fail_utc": "2026-11-24T09:57:21Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-01T02:08:52Z"
     },
     "https://138.199.35.202:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -3142,9 +3140,8 @@
     },
     "https://24.142.229.178:8090?allowInsecure=1&sni=24.142.229.178": {
       "ever_passed": true,
-      "fail_streak": 3,
-      "last_pass_utc": "2026-11-11T19:38:21Z",
-      "last_fail_utc": "2026-11-25T21:43:36Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-01T02:08:52Z"
     },
     "https://null:null@138.199.35.219:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -3236,9 +3233,8 @@
     },
     "https://null:None@138.199.35.219:9002?allowInsecure=1&sni=138.199.35.219": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-23T07:42:38Z",
-      "last_fail_utc": "2026-11-24T09:57:21Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-01T02:08:52Z"
     },
     "https://137.175.22.40:443?allowInsecure=1&sni=137.175.22.40": {
       "ever_passed": false,
@@ -3627,8 +3623,9 @@
     },
     "https://138.199.35.195:9002?allowInsecure=1&sni=138.199.35.195": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-11-30T08:26:55Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-11-30T08:26:55Z",
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "https://38.28.185.143:443?allowInsecure=1&sni=38.28.185.143": {
       "ever_passed": false,
@@ -3687,9 +3684,9 @@
     },
     "https://null:null@23.133.176.14:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-11-29T20:34:51Z",
-      "last_fail_utc": "2026-11-30T08:26:55Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "https://6286105c-fb6d-11ef-be96-f23c93136cb3:6286105c-fb6d-11ef-be96-f23c93136cb3@3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com:5443?sni=3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com": {
       "ever_passed": true,
@@ -3808,11 +3805,19 @@
     },
     "https://null:None@138.199.35.214:9002?allowInsecure=1&sni=138.199.35.214": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-11-29T20:34:51Z",
-      "last_fail_utc": "2026-11-30T08:26:55Z"
+      "last_fail_utc": "2026-12-01T02:08:52Z"
     },
     "vless://0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85@172.104.48.162:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8&security=reality&sid=9360f0d0&sni=itunes.apple.com&type=ws": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "vless://911dce8c-a2d7-4267-acb4-1dec7cc360c4@139.162.91.228:443?allowInsecure=1&fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c&security=reality&sid=d1244137&sni=itunes.apple.com&type=ws": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://133.18.200.207:343?allowInsecure=1": {
       "ever_passed": false,
       "fail_streak": 0
     }
