@@ -3,9 +3,9 @@
   "nodes": {
     "hysteria2://qtMKhrFAMrVZUfupkc5CFHmRKYtNPSjt@165.154.193.165:443?insecure=1&obfs=salamander&obfs-password=d7897b996af77eeecb7ac010361d74fb&sni=165.154.193.165": {
       "ever_passed": true,
-      "fail_streak": 45,
+      "fail_streak": 46,
       "last_pass_utc": "2026-11-10T07:21:35Z",
-      "last_fail_utc": "2026-12-04T20:53:50Z"
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "vless://E87458F5-4186-41CA-A12C-8AF69A337A67@sg2-r.link-t7.com:10037?encryption=none&flow=&fp=chrome&mode=gun&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&security=reality&serviceName=update&sid=686c0ef0&sni=s0.awsstatic.com&type=grpc": {
       "ever_passed": true,
@@ -525,8 +525,9 @@
     },
     "https://fan.226278.xyz:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@172.64.52.6:8880?host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560security%3Dtls&security=none&type=ws": {
       "ever_passed": false,
@@ -583,9 +584,8 @@
     },
     "https://fan.571589.xyz:443": {
       "ever_passed": true,
-      "fail_streak": 1,
-      "last_pass_utc": "2026-12-04T07:58:06Z",
-      "last_fail_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-05T07:49:52Z"
     },
     "https://138.199.35.210:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -678,8 +678,9 @@
     },
     "https://138.199.35.212:9002?allowInsecure=1&sni=138.199.35.212": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "hysteria2://https%3A%2F%2Fxship.top@starlink-ft.251313.xyz:443?insecure=1&sni=xship.top": {
       "ever_passed": true,
@@ -960,9 +961,9 @@
     },
     "https://null:null@138.199.35.215:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-04T07:58:06Z",
-      "last_fail_utc": "2026-12-04T20:53:50Z"
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://null:null@138.199.35.217:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -1009,9 +1010,8 @@
     },
     "https://bnVsbDpudWxs:@fan.571589.xyz:443": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-10T19:45:21Z",
-      "last_fail_utc": "2026-11-11T19:38:21Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-05T07:49:52Z"
     },
     "https://null:null@138.199.35.196:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -1136,8 +1136,9 @@
     },
     "https://null:null@138.199.35.195:9002?allowInsecure=1&sni=138.199.35.195": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://goedkoopgeluid.icu:443?allowInsecure=1&sni=goedkoopgeluid.icu": {
       "ever_passed": false,
@@ -1595,8 +1596,9 @@
     },
     "https://38.28.193.1:443?allowInsecure=1&sni=38.28.193.1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://138.199.35.199:9002?allowInsecure=1&sni=138.199.35.199": {
       "ever_passed": true,
@@ -1650,9 +1652,9 @@
     },
     "https://null:null@138.199.35.220:9002?allowInsecure=1&sni=138.199.35.220": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-04T07:58:06Z",
-      "last_fail_utc": "2026-12-04T20:53:50Z"
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://6b7c1278-ff9d-11ee-84ca-f23c913c8d2b:6b7c1278-ff9d-11ee-84ca-f23c913c8d2b@2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com:443?sni=2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com": {
       "ever_passed": true,
@@ -1688,9 +1690,9 @@
     },
     "https://137.175.22.120:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-04T07:58:06Z",
-      "last_fail_utc": "2026-12-04T20:53:50Z"
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://null:null@138.199.35.209:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -2102,8 +2104,9 @@
     },
     "https://138.199.35.211:9002?allowInsecure=1&sni=138.199.35.211": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://null:None@webdrone.club:443": {
       "ever_passed": false,
@@ -2336,8 +2339,9 @@
     },
     "https://138.199.35.198:9002?allowInsecure=1&sni=138.199.35.198": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://crosscards.site:443?sni=crosscards.site": {
       "ever_passed": false,
@@ -2670,9 +2674,9 @@
     },
     "https://testuser1:e4b72b531a2d10900519@162.243.146.243:443?allowInsecure=1&sni=a2f392f3.acsnet.co": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-04T07:58:06Z",
-      "last_fail_utc": "2026-12-04T20:53:50Z"
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://44.217.145.28:8443?allowInsecure=1": {
       "ever_passed": true,
@@ -3520,9 +3524,9 @@
     },
     "https://172.64.68.89:443?allowInsecure=1&sni=172.64.68.89": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-04T07:58:06Z",
-      "last_fail_utc": "2026-12-04T20:53:50Z"
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://152.233.50.145:9443?allowInsecure=1": {
       "ever_passed": true,
@@ -3548,8 +3552,9 @@
     },
     "https://null:null@138.199.35.214:9002?allowInsecure=1&sni=138.199.35.214": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@162.35.101.177:443?fp=edge&host=99f2107b03f8&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&security=reality&sid=bd8f712209a9c283&sni=0592efg.us8.h1clayd.click&type=grpc": {
       "ever_passed": false,
@@ -3841,8 +3846,9 @@
     },
     "vless://20c84c6b-a290-4509-a61f-df91a053f6d6@198.46.152.61:8444?allowInsecure=1&security=tls&sni=www.microsoft.com&type=tcp": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "https://brd-customer-hl_c4f137eb-zone-isp_proxy1-ip-158.46.128.153:6q67pd3ttaqp@brd.superproxy.io:44445": {
       "ever_passed": true,
@@ -3851,8 +3857,9 @@
     },
     "https://209.148.53.153:8090?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
     },
     "vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ&security=reality&sid=04bc2d25&sni=itunes.apple.com&type=ws": {
       "ever_passed": false,
@@ -3860,8 +3867,19 @@
     },
     "https://brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.61.26:r8rv5cfp013l@brd.superproxy.io:44445": {
       "ever_passed": true,
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-04T20:53:50Z",
+      "last_fail_utc": "2026-12-05T07:49:52Z"
+    },
+    "https://brd-customer-hl_9221adb1-zone-isp_proxy1-ip-176.100.138.42:d0rfia3gczd6@brd.superproxy.io:44445": {
+      "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-04T20:53:50Z"
+      "last_pass_utc": "2026-12-05T07:49:52Z"
+    },
+    "https://brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.217.42:d0rfia3gczd6@brd.superproxy.io:44445": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-05T07:49:52Z"
     }
   }
 }
