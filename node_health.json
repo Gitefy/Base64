@@ -3,9 +3,9 @@
   "nodes": {
     "hysteria2://qtMKhrFAMrVZUfupkc5CFHmRKYtNPSjt@165.154.193.165:443?insecure=1&obfs=salamander&obfs-password=d7897b996af77eeecb7ac010361d74fb&sni=165.154.193.165": {
       "ever_passed": true,
-      "fail_streak": 48,
+      "fail_streak": 49,
       "last_pass_utc": "2026-11-10T07:21:35Z",
-      "last_fail_utc": "2026-12-06T07:37:34Z"
+      "last_fail_utc": "2026-12-06T20:33:40Z"
     },
     "vless://E87458F5-4186-41CA-A12C-8AF69A337A67@sg2-r.link-t7.com:10037?encryption=none&flow=&fp=chrome&mode=gun&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&security=reality&serviceName=update&sid=686c0ef0&sni=s0.awsstatic.com&type=grpc": {
       "ever_passed": true,
@@ -803,9 +803,9 @@
     },
     "https://null:None@138.199.35.219:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-05T20:31:52Z",
-      "last_fail_utc": "2026-12-06T07:37:34Z"
+      "last_fail_utc": "2026-12-06T20:33:40Z"
     },
     "vless://a1a6a3be-2bf9-46a2-bc24-328306e49ab7@172.67.220.58:443?allowInsecure=1&host=7-M17.KuWAit.kdNS.fR&path=%2FfVs1qv0xm8dxmnwuaPwokxgY4XlP&security=tls&sni=7-m17.kUWaIT.kDnS.Fr&type=ws": {
       "ever_passed": false,
@@ -869,9 +869,8 @@
     },
     "https://38.28.193.188:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-23T23:55:26Z",
-      "last_fail_utc": "2026-11-25T08:38:02Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-06T20:33:40Z"
     },
     "https://null:null@138.199.35.197:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -1923,9 +1922,8 @@
     },
     "https://162.217.114.50:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-23T23:55:26Z",
-      "last_fail_utc": "2026-11-25T08:38:02Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-06T20:33:40Z"
     },
     "https://54.190.176.228:8443?allowInsecure=1": {
       "ever_passed": true,
@@ -2269,9 +2267,8 @@
     },
     "https://138.199.35.200:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
-      "last_pass_utc": "2026-12-05T20:31:52Z",
-      "last_fail_utc": "2026-12-06T07:37:34Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-06T20:33:40Z"
     },
     "vless://57beeeb0-03fc-4fc9-94da-7604488a7134@funagfrdfs.alixxplay.com:35544?flow=xtls-rprx-vision&fp=ios&pbk=HrcXRHtsitc_AVlN-_8fZuRgaP-Mqa_9JJotI9OnkVc&security=reality&sid=25c79e5856c7&sni=iosapps.itunes.apple.com&type=tcp": {
       "ever_passed": false,
@@ -2876,8 +2873,9 @@
     },
     "https://fan.571589.xyz:443?allowInsecure=1&sni=fan.571589.xyz": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-06T07:37:34Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-06T07:37:34Z",
+      "last_fail_utc": "2026-12-06T20:33:40Z"
     },
     "vless://ef857676-6b00-4c1b-8d98-712dd355230a@jp.huahua.wiki:443?flow=xtls-rprx-vision&fp=chrome&pbk=dr63-MwSmvcVljij8PHNZasukHgBv0mHk-QKa7i4yyo&security=reality&sid=bff486649d0ae69e&sni=www.apple.com&type=tcp": {
       "ever_passed": false,
@@ -3888,9 +3886,9 @@
     },
     "https://null:null@138.199.35.207:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-05T20:31:52Z",
-      "last_fail_utc": "2026-12-06T07:37:34Z"
+      "last_fail_utc": "2026-12-06T20:33:40Z"
     },
     "https://brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-178.171.4.212:h3cybj4602ww@brd.superproxy.io:44445?sni=brd.superproxy.io": {
       "ever_passed": false,
@@ -3902,8 +3900,9 @@
     },
     "https://brd-customer-hl_2001fd84-zone-isp_proxy1-ip-158.46.196.41:zy2hmqcbqn3e@brd.superproxy.io:44445?sni=brd.superproxy.io": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-06T07:37:34Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-06T07:37:34Z",
+      "last_fail_utc": "2026-12-06T20:33:40Z"
     },
     "https://brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-91.108.222.123:e1dlf4jjg6uv@brd.superproxy.io:44445?sni=brd.superproxy.io": {
       "ever_passed": true,
@@ -3917,10 +3916,39 @@
     },
     "vmess:{\"add\":\"192.220.0.57\",\"aid\":0,\"host\":\"\",\"id\":\"9f48d436-3c48-4553-d1d9-d87623948e23\",\"net\":\"http\",\"path\":\"\",\"port\":8080,\"scy\":\"auto\",\"sni\":\"\",\"tls\":\"none\",\"type\":\"none\",\"v\":\"2\"}": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-06T07:37:34Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-06T07:37:34Z",
+      "last_fail_utc": "2026-12-06T20:33:40Z"
     },
     "https://brd-customer-hl_94473ed3-zone-isp_proxy1-ip-178.171.49.208:s0db5jqmtge0@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-178.171.15.39:xevvyfokhp9c@brd.superproxy.io:44445?sni=brd.superproxy.io": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_73a5da09-zone-isp_proxy2-ip-168.158.211.11:8ad5eunh3y35@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_2285d03b-zone-isp_proxy1-ip-95.135.35.44:467ze9ytmwif@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-92.112.19.77:9p27ahf20ga4@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-176.100.137.119:r8rv5cfp013l@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_91929227-zone-isp_proxy1-ip-178.171.35.144:y1b477173dui@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_fced3639-zone-isp_proxy1-ip-31.105.186.198:z7mlwwwy0c7u@brd.superproxy.io:44445": {
       "ever_passed": false,
       "fail_streak": 0
     }
