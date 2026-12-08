@@ -11,8 +11,8 @@
   "retired_sources_count": 6,
   "retired_this_run": [],
   "manual_seed_nodes": 3,
-  "previous_github_nodes": 5,
-  "source_nodes": 22,
+  "previous_github_nodes": 9,
+  "source_nodes": 20,
   "jikun_source_nodes": 0,
   "jikun_clash_proxies": 0,
   "jikun_extra_source_nodes": 0,
@@ -25,12 +25,12 @@
   "mitce_clash_proxies": 0,
   "abyss_source_nodes": 0,
   "abyss_clash_proxies": 0,
-  "filtered_unique": 22,
-  "testable": 17,
-  "usable": 7,
-  "strict_selected": 7,
-  "grace_retained": 2,
-  "selected": 9,
+  "filtered_unique": 26,
+  "testable": 20,
+  "usable": 9,
+  "strict_selected": 9,
+  "grace_retained": 6,
+  "selected": 15,
   "test_location": "china-vps-self-hosted",
   "probe_binary": "/opt/china-probe/mihomo",
   "probe_routing_mark": 524288,
@@ -46,34 +46,34 @@
   "max_delay_ms": 3000,
   "endpoint_duplicates_removed": 1,
   "usable_by_country": {
-    "US": 6,
-    "SG": 1,
-    "JP": 0
-  },
-  "strict_selected_by_country": {
-    "US": 6,
-    "SG": 1,
-    "JP": 0
-  },
-  "grace_retained_by_country": {
-    "US": 2,
-    "SG": 0,
-    "JP": 0
-  },
-  "selected_by_country": {
     "US": 8,
     "SG": 1,
     "JP": 0
   },
+  "strict_selected_by_country": {
+    "US": 8,
+    "SG": 1,
+    "JP": 0
+  },
+  "grace_retained_by_country": {
+    "US": 5,
+    "SG": 1,
+    "JP": 0
+  },
+  "selected_by_country": {
+    "US": 13,
+    "SG": 2,
+    "JP": 0
+  },
   "quota_if_capped": {
-    "US": 6,
+    "US": 8,
     "SG": 1,
     "JP": 0
   },
   "selected_latency_ms": {
-    "min": 1238,
-    "max": 2102,
-    "median": 1451
+    "min": 923,
+    "max": 1992,
+    "median": 1411
   },
-  "generated_at_utc": "2026-12-08T02:02:37Z"
+  "generated_at_utc": "2026-12-08T18:31:17Z"
 }
