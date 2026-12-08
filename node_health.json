@@ -3,9 +3,9 @@
   "nodes": {
     "hysteria2://qtMKhrFAMrVZUfupkc5CFHmRKYtNPSjt@165.154.193.165:443?insecure=1&obfs=salamander&obfs-password=d7897b996af77eeecb7ac010361d74fb&sni=165.154.193.165": {
       "ever_passed": true,
-      "fail_streak": 50,
+      "fail_streak": 51,
       "last_pass_utc": "2026-11-10T07:21:35Z",
-      "last_fail_utc": "2026-12-07T08:17:48Z"
+      "last_fail_utc": "2026-12-08T02:02:37Z"
     },
     "vless://E87458F5-4186-41CA-A12C-8AF69A337A67@sg2-r.link-t7.com:10037?encryption=none&flow=&fp=chrome&mode=gun&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&security=reality&serviceName=update&sid=686c0ef0&sni=s0.awsstatic.com&type=grpc": {
       "ever_passed": true,
@@ -869,9 +869,9 @@
     },
     "https://38.28.193.188:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-06T20:33:40Z",
-      "last_fail_utc": "2026-12-07T08:17:48Z"
+      "last_fail_utc": "2026-12-08T02:02:37Z"
     },
     "https://null:null@138.199.35.197:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -1278,8 +1278,9 @@
     },
     "https://138.199.35.217:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-07T08:17:48Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-07T08:17:48Z",
+      "last_fail_utc": "2026-12-08T02:02:37Z"
     },
     "https://bnVsbDpudWxs:@berniesbodybla.fun:443": {
       "ever_passed": false,
@@ -1922,9 +1923,9 @@
     },
     "https://162.217.114.50:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-06T20:33:40Z",
-      "last_fail_utc": "2026-12-07T08:17:48Z"
+      "last_fail_utc": "2026-12-08T02:02:37Z"
     },
     "https://54.190.176.228:8443?allowInsecure=1": {
       "ever_passed": true,
@@ -2268,9 +2269,9 @@
     },
     "https://138.199.35.200:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-06T20:33:40Z",
-      "last_fail_utc": "2026-12-07T08:17:48Z"
+      "last_fail_utc": "2026-12-08T02:02:37Z"
     },
     "vless://57beeeb0-03fc-4fc9-94da-7604488a7134@funagfrdfs.alixxplay.com:35544?flow=xtls-rprx-vision&fp=ios&pbk=HrcXRHtsitc_AVlN-_8fZuRgaP-Mqa_9JJotI9OnkVc&security=reality&sid=25c79e5856c7&sni=iosapps.itunes.apple.com&type=tcp": {
       "ever_passed": false,
@@ -2693,7 +2694,7 @@
     "https://138.199.35.202:9002?allowInsecure=1": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-11-26T21:35:06Z"
+      "last_pass_utc": "2026-12-08T02:02:37Z"
     },
     "https://kimberlymilano.icu:443?sni=kimberlymilano.icu": {
       "ever_passed": false,
@@ -2893,8 +2894,9 @@
     },
     "https://172.64.68.89:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-07T08:17:48Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-07T08:17:48Z",
+      "last_fail_utc": "2026-12-08T02:02:37Z"
     },
     "https://null:null@tzoa.fun:443": {
       "ever_passed": false,
@@ -3980,6 +3982,57 @@
     "https://brd-customer-hl_1558b96b-zone-isp_proxy1-ip-31.204.16.249:mrlo2mp61vrn@brd.superproxy.io:44445": {
       "ever_passed": false,
       "fail_streak": 0
+    },
+    "https://brd-customer-hl_fced3639-zone-isp_proxy1-ip-158.46.196.236:z7mlwwwy0c7u@brd.superproxy.io:44445": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-08T02:02:37Z"
+    },
+    "vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?allowInsecure=1&fp=chrome&security=tls&sni=www.microsoft.com&type=tcp": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-08T02:02:37Z"
+    },
+    "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@172.67.251.210:2096?fp=chrome&host=f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev&path=%2F&security=tls&sni=f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev&type=ws": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-08T02:02:37Z"
+    },
+    "https://149.88.21.129:443?allowInsecure=1&sni=149.88.21.129": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-08T02:02:37Z"
+    },
+    "https://38.28.185.197:443?allowInsecure=1&sni=38.28.185.197": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://06H4KQFP84LGK9A97U7IJ5PF2IKSP1GU5NK2IAA93MLLHM4RUKHNDK41BS:x@by-us-fmt-5-edge-4.bringyour.com:7167?allowInsecure=1": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-08T02:02:37Z"
+    },
+    "https://brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-91.108.222.149:wxm83mqupmpl@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-168.158.111.146:7nps29zz4w79@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.209.214:bpgraj9z921o@brd.superproxy.io:44445?sni=brd.superproxy.io": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-08T02:02:37Z"
+    },
+    "https://brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-72.56.164.160:wxm83mqupmpl@brd.superproxy.io:44445": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.230.6:443?allowInsecure=1&fp=edge&host=99f2107b03f8&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&security=reality&sid=bd8f712209a9c283&sni=0592efg.us8.h1clayd.click&type=grpc": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-08T02:02:37Z"
     }
   }
 }
