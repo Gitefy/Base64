@@ -3,9 +3,9 @@
   "nodes": {
     "hysteria2://qtMKhrFAMrVZUfupkc5CFHmRKYtNPSjt@165.154.193.165:443?insecure=1&obfs=salamander&obfs-password=d7897b996af77eeecb7ac010361d74fb&sni=165.154.193.165": {
       "ever_passed": true,
-      "fail_streak": 69,
+      "fail_streak": 70,
       "last_pass_utc": "2026-11-10T07:21:35Z",
-      "last_fail_utc": "2026-12-18T22:00:41Z"
+      "last_fail_utc": "2026-12-19T05:16:05Z"
     },
     "vless://E87458F5-4186-41CA-A12C-8AF69A337A67@sg2-r.link-t7.com:10037?encryption=none&flow=&fp=chrome&mode=gun&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&security=reality&serviceName=update&sid=686c0ef0&sni=s0.awsstatic.com&type=grpc": {
       "ever_passed": true,
@@ -193,9 +193,8 @@
     },
     "https://null:None@138.199.35.217:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
-      "last_pass_utc": "2026-11-14T22:26:36Z",
-      "last_fail_utc": "2026-11-15T06:36:16Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "hysteria2://992cf364-e298-4da6-a928-d2d570f57228@BGP1.abyssvpn.com:31104?insecure=1": {
       "ever_passed": false,
@@ -553,9 +552,8 @@
     },
     "https://null:null@fan.365747.xyz:443": {
       "ever_passed": true,
-      "fail_streak": 3,
-      "last_pass_utc": "2026-12-01T02:08:52Z",
-      "last_fail_utc": "2026-12-04T07:58:06Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "https://138.199.35.204:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -623,9 +621,8 @@
     },
     "https://138.199.35.201:9002?allowInsecure=1&sni=138.199.35.201": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-13T19:44:31Z",
-      "last_fail_utc": "2026-11-14T18:05:39Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?insecure=1&sni=xship.top": {
       "ever_passed": true,
@@ -1604,9 +1601,8 @@
     },
     "https://138.199.35.199:9002?allowInsecure=1&sni=138.199.35.199": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-11-06T19:26:18Z",
-      "last_fail_utc": "2026-11-07T13:05:20Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "https://207.5.30.9:443?allowInsecure=1": {
       "ever_passed": true,
@@ -1616,9 +1612,9 @@
     },
     "https://138.199.35.209:9002?allowInsecure=1&sni=138.199.35.209": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-18T12:49:38Z",
-      "last_fail_utc": "2026-12-18T22:00:41Z"
+      "last_fail_utc": "2026-12-19T05:16:05Z"
     },
     "https://137.175.22.56:443?allowInsecure=1": {
       "ever_passed": true,
@@ -2343,9 +2339,8 @@
     },
     "https://138.199.35.198:9002?allowInsecure=1&sni=138.199.35.198": {
       "ever_passed": true,
-      "fail_streak": 1,
-      "last_pass_utc": "2026-12-18T12:49:38Z",
-      "last_fail_utc": "2026-12-18T22:00:41Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "https://crosscards.site:443?sni=crosscards.site": {
       "ever_passed": false,
@@ -3162,8 +3157,9 @@
     },
     "https://null:null@138.199.35.219:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-18T22:00:41Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-18T22:00:41Z",
+      "last_fail_utc": "2026-12-19T05:16:05Z"
     },
     "https://162.217.114.50:443?allowInsecure=1&sni=162.217.114.50": {
       "ever_passed": true,
@@ -4301,8 +4297,9 @@
       "fail_streak": 0
     },
     "https://138.199.35.214:9002?allowInsecure=1&sni=138.199.35.214": {
-      "ever_passed": false,
-      "fail_streak": 0
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "https://3.224.225.34:443?allowInsecure=1": {
       "ever_passed": false,
@@ -4380,7 +4377,7 @@
     "vmess:{\"add\":\"76.9.109.69\",\"aid\":0,\"host\":\"\",\"id\":\"5c040f1d-45db-43bd-8d46-e4950e433735\",\"net\":\"tcp\",\"path\":\"\",\"port\":11371,\"scy\":\"auto\",\"sni\":\"xmfhlpy.com\",\"tls\":\"tls\",\"type\":\"none\",\"v\":\"2\"}": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-18T22:00:41Z"
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.175.144.181:19999": {
       "ever_passed": false,
@@ -4393,17 +4390,56 @@
     "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.43:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-18T22:00:41Z"
+      "last_pass_utc": "2026-12-19T05:16:05Z"
     },
     "https://154.26.138.233:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-18T22:00:41Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-18T22:00:41Z",
+      "last_fail_utc": "2026-12-19T05:16:05Z"
     },
     "https://64.98.50.100:443?allowInsecure=1&sni=64.98.50.100": {
       "ever_passed": true,
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-18T22:00:41Z",
+      "last_fail_utc": "2026-12-19T05:16:05Z"
+    },
+    "https://154.26.138.78:443?allowInsecure=1&sni=154.26.138.78": {
+      "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-18T22:00:41Z"
+      "last_pass_utc": "2026-12-19T05:16:05Z"
+    },
+    "https://bnVsbDpudWxs:@fan.365747.xyz:443?allowInsecure=1&sni=fan.365747.xyz": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://null:null@138.199.35.215:9002?allowInsecure=1&sni=138.199.35.215": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://138.199.35.203:9002?allowInsecure=1&sni=138.199.35.203": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
+    },
+    "https://198.44.139.43:9443?allowInsecure=1&sni=198.44.139.43": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
+    },
+    "https://38.28.193.71:443?allowInsecure=1&sni=38.28.193.71": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
+    },
+    "https://38.28.193.122:443?allowInsecure=1&sni=38.28.193.122": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-19T05:16:05Z"
+    },
+    "https://154.26.138.166:443?allowInsecure=1": {
+      "ever_passed": false,
+      "fail_streak": 0
     }
   }
 }
