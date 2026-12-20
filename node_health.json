@@ -3,9 +3,9 @@
   "nodes": {
     "hysteria2://qtMKhrFAMrVZUfupkc5CFHmRKYtNPSjt@165.154.193.165:443?insecure=1&obfs=salamander&obfs-password=d7897b996af77eeecb7ac010361d74fb&sni=165.154.193.165": {
       "ever_passed": true,
-      "fail_streak": 73,
+      "fail_streak": 74,
       "last_pass_utc": "2026-11-10T07:21:35Z",
-      "last_fail_utc": "2026-12-19T21:21:13Z"
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "vless://E87458F5-4186-41CA-A12C-8AF69A337A67@sg2-r.link-t7.com:10037?encryption=none&flow=&fp=chrome&mode=gun&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&security=reality&serviceName=update&sid=686c0ef0&sni=s0.awsstatic.com&type=grpc": {
       "ever_passed": true,
@@ -75,8 +75,9 @@
       "fail_streak": 0
     },
     "https://null:None@138.199.35.217:9002?allowInsecure=1&sni=138.199.35.217": {
-      "ever_passed": false,
-      "fail_streak": 0
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "vless://E87458F5-4186-41CA-A12C-8AF69A337A67@jp2-r.link-t7.com:10032?encryption=none&flow=&fp=chrome&mode=gun&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&security=reality&serviceName=update&sid=686c0ef0&sni=s0.awsstatic.com&type=grpc": {
       "ever_passed": false,
@@ -558,9 +559,9 @@
     },
     "https://138.199.35.204:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-19T17:08:22Z",
-      "last_fail_utc": "2026-12-19T21:21:13Z"
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "https://null:null@38.28.193.188:443?allowInsecure=1": {
       "ever_passed": true,
@@ -761,8 +762,9 @@
     },
     "https://138.199.35.218:9002?allowInsecure=1&sni=138.199.35.218": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-19T21:21:13Z",
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "https://null:None@138.199.35.198:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -800,9 +802,9 @@
     },
     "https://null:None@138.199.35.219:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-19T17:08:22Z",
-      "last_fail_utc": "2026-12-19T21:21:13Z"
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "vless://a1a6a3be-2bf9-46a2-bc24-328306e49ab7@172.67.220.58:443?allowInsecure=1&host=7-M17.KuWAit.kdNS.fR&path=%2FfVs1qv0xm8dxmnwuaPwokxgY4XlP&security=tls&sni=7-m17.kUWaIT.kDnS.Fr&type=ws": {
       "ever_passed": false,
@@ -1179,9 +1181,8 @@
     },
     "https://fan.587475.xyz:443?sni=fan.587475.xyz": {
       "ever_passed": true,
-      "fail_streak": 3,
-      "last_pass_utc": "2026-10-27T22:15:58Z",
-      "last_fail_utc": "2026-11-13T06:48:14Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "vless://e9d9f06f-d5dd-460a-998f-52efc4732636@172.64.144.180:8880?host=bitter-meadow-1d60.313-0f9.workers.dev&path=%2Fpyip%3DProxyIP.SG.CMLiussss.net&security=none&type=ws": {
       "ever_passed": false,
@@ -1278,7 +1279,7 @@
     "https://138.199.35.217:9002?allowInsecure=1": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "https://bnVsbDpudWxs:@berniesbodybla.fun:443": {
       "ever_passed": false,
@@ -1505,8 +1506,9 @@
     },
     "https://137.175.22.40:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-19T21:21:13Z",
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "https://fan.365747.xyz:443?allowInsecure=1": {
       "ever_passed": true,
@@ -1566,9 +1568,9 @@
     },
     "https://null:null@138.199.35.206:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-19T17:08:22Z",
-      "last_fail_utc": "2026-12-19T21:21:13Z"
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "https://null:null@138.199.35.204:9002?allowInsecure=1": {
       "ever_passed": true,
@@ -1916,14 +1918,15 @@
     },
     "https://138.199.35.220:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-19T17:08:22Z",
-      "last_fail_utc": "2026-12-19T21:21:13Z"
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "https://162.217.114.50:443?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "fail_streak": 1,
+      "last_pass_utc": "2026-12-19T21:21:13Z",
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "https://54.190.176.228:8443?allowInsecure=1": {
       "ever_passed": true,
@@ -2846,9 +2849,9 @@
     },
     "https://null:null@138.199.35.213:9002?allowInsecure=1": {
       "ever_passed": true,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_pass_utc": "2026-12-19T17:08:22Z",
-      "last_fail_utc": "2026-12-19T21:21:13Z"
+      "last_fail_utc": "2026-12-20T05:04:41Z"
     },
     "https://null:null@44.248.167.117:8443?allowInsecure=1": {
       "ever_passed": true,
@@ -3637,9 +3640,8 @@
     },
     "https://null:None@138.199.35.197:9002?allowInsecure=1&sni=138.199.35.197": {
       "ever_passed": true,
-      "fail_streak": 2,
-      "last_pass_utc": "2026-12-08T18:31:17Z",
-      "last_fail_utc": "2026-12-10T03:05:14Z"
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "https://138.199.35.195:9002?allowInsecure=1&sni=138.199.35.195": {
       "ever_passed": true,
@@ -4377,7 +4379,7 @@
     "vmess:{\"add\":\"76.9.109.69\",\"aid\":0,\"host\":\"\",\"id\":\"5c040f1d-45db-43bd-8d46-e4950e433735\",\"net\":\"tcp\",\"path\":\"\",\"port\":11371,\"scy\":\"auto\",\"sni\":\"xmfhlpy.com\",\"tls\":\"tls\",\"type\":\"none\",\"v\":\"2\"}": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.175.144.181:19999": {
       "ever_passed": false,
@@ -4390,7 +4392,7 @@
     "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.43:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "https://154.26.138.233:443?allowInsecure=1": {
       "ever_passed": true,
@@ -4469,12 +4471,12 @@
     "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.16:52014?allowInsecure=1&flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.115:52014?allowInsecure=1&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "last_pass_utc": "2026-12-20T05:04:41Z"
     },
     "https://198.54.133.235:443?allowInsecure=1": {
       "ever_passed": true,
@@ -4489,7 +4491,20 @@
     "vmess:{\"add\":\"173.232.182.168\",\"aid\":0,\"host\":\"\",\"id\":\"5c040f1d-45db-43bd-8d46-e4950e433735\",\"net\":\"tcp\",\"path\":\"\",\"port\":11371,\"scy\":\"auto\",\"sni\":\"xmfhlpy.com\",\"tls\":\"tls\",\"type\":\"none\",\"v\":\"2\"}": {
       "ever_passed": true,
       "fail_streak": 0,
-      "last_pass_utc": "2026-12-19T21:21:13Z"
+      "last_pass_utc": "2026-12-20T05:04:41Z"
+    },
+    "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.115:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp": {
+      "ever_passed": true,
+      "fail_streak": 0,
+      "last_pass_utc": "2026-12-20T05:04:41Z"
+    },
+    "vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms&security=reality&sid=772bef67&sni=itunes.apple.com&type=ws": {
+      "ever_passed": false,
+      "fail_streak": 0
+    },
+    "https://64.176.51.83:8443?allowInsecure=1&sni=64.176.51.83": {
+      "ever_passed": false,
+      "fail_streak": 0
     }
   }
 }
